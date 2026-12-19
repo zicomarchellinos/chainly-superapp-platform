@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chainly SuperApp — Ride, Food, Send & Pay</title>
+<meta name="description" content="Chainly SuperApp: demo super app (ride, food delivery, parcel, e-wallet). Simulation portfolio project.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="brand" data-nav="home" aria-label="Chainly home">
+    <span class="brand-mark">C</span><span class="brand-name">Chainly</span>
+  </button>
+  <nav class="topnav" id="topnav"></nav>
+  <div class="top-actions">
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="lang-id" class="lang-btn">ID</button><button id="lang-en" class="lang-btn">EN</button>
+    </div>
+    <button id="bell" class="icon-btn" aria-label="Notifications">🔔<span id="bell-badge" class="badge hidden">0</span></button>
+    <button id="auth-btn" class="btn btn-small btn-primary"></button>
+  </div>
+</header>
+
+<main id="app" class="container"></main>
+
+<nav class="tabbar" id="tabbar"></nav>
+<div id="toast" class="toast hidden" role="status"></div>
+
+<footer class="footer">
+  <p id="footer-text"></p>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
